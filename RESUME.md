@@ -9,5 +9,5 @@ See docs/plan.md for the edition and scans. Rerun the text with
 - [x] Layout, notes, italics
 - [x] Build, checks, PDF, README, about.html
 - [x] Cover made (Antigravity, through tools/make_cover.py)
-- [ ] Daniel approves the cover
-- [ ] Daniel's go-ahead to publish, then AGENTS.md section 4 (nothing is public yet; there is no remote)
+- [x] Daniel approved the cover and publishing (2026-12-27)
+- [ ] Publish (AGENTS.md section 4)

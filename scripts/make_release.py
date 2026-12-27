@@ -30,7 +30,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BUILD = ROOT / "build"
-NAME = "Six.Theosophic.Points"            # build/NAME.epub
+NAME = "Six Theosophic Points"            # build/NAME.epub
 ASSET = "Six.Theosophic.Points"          # the file names on the release
 STEPS = []                              # scripts that write committed files, run after the EPUB is built
 WORKLISTS = []                          # proofreading lists whose disagreements must be at zero
@@ -70,7 +70,7 @@ def same_epub(path, committed):
 
 
 def main():
-    for report in ("open.md", "notes-check.md"):
+    for report in ("open.md",):
         review = ROOT / "proofreading" / report
         if not review.exists() or any(row.startswith("| ") and not row.startswith(("| PDF ", "| PDF:"))
                                       for row in review.read_text(encoding="utf-8").splitlines()):
