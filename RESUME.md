@@ -10,4 +10,5 @@ See docs/plan.md for the edition and scans. Rerun the text with
 - [x] Build, checks, PDF, README, about.html
 - [x] Cover made (Antigravity, through tools/make_cover.py)
 - [x] Daniel approved the cover and publishing (2026-12-27)
-- [ ] Publish (AGENTS.md section 4)
+- [x] Published 2026-12-27: GitHub v1.0, Mac library, Internet Archive (six-theosophic-points-1919-anamnesis-edition), site, catalogs
+- [ ] Copy the release EPUB to the Kindle and the ASUS laptop (both were off or out of reach on 2026-12-27)
