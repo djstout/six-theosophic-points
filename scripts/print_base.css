@@ -1,0 +1,51 @@
+/* Canonical Anamnesis Editions shared base print rules (reference for scripts/build_pdf.py).
+ * Keeps 6x9" PDF typography uniform across all books:
+ * - No hyphenation on centered title pages
+ * - Suppressed running headers on solo Part divider pages
+ * - Compact 2-column PDF index (single-column + A-Z bar remain in EPUB)
+ * - Breathing space before TOC dotted leaders
+ */
+@page {
+  size: 6in 9in;
+  margin: 0.8in 0.7in 0.85in 0.7in;
+  @top-center {
+    content: string(chapter);
+    font-size: 7.5pt;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #8b6324;
+  }
+  @bottom-center {
+    content: counter(page);
+    font-size: 9pt;
+  }
+}
+@page cover { margin: 0; @top-center { content: none } @bottom-center { content: none } }
+@page front { @top-center { content: none } @bottom-center { content: none } }
+@page divider { @top-center { content: none } @bottom-center { content: none } }
+@page :blank { @top-center { content: none } @bottom-center { content: none } }
+
+section.cover-page { page: cover; }
+section.front { page: front; }
+section.divider { page: divider; }
+
+.title-page, .title-page p, .title-page h1 {
+  hyphens: none;
+  -webkit-hyphens: none;
+}
+
+.toc-list a::after {
+  content: leader('.') " " target-counter(attr(href), page);
+}
+
+section#index .az-bar { display: none; }
+section#index .idx-columns { column-count: 2; column-gap: 0.25in; }
+section#index h2.idx-letter { font-size: 9.5pt; margin: 0.6em 0 0.2em 0; break-after: avoid; }
+section#index p.idx-entry {
+  font-size: 8pt;
+  line-height: 1.3;
+  border-bottom: none;
+  padding: 0.04em 0 0.04em 0.8em;
+  margin: 0.08em 0;
+  text-indent: -0.8em;
+}
