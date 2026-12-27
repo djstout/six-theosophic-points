@@ -1,6 +1,6 @@
 # Six Theosophic Points
 
-Jacob Böhme’s *Six Theosophic Points and Other Writings*, newly translated into English by John Rolleston Earle, M.A. Constable and Company, London, 1919. Anamnesis Edition 1.0, prepared by Daniel Stout II.
+Jacob Böhme’s *Six Theosophic Points and Other Writings*, newly translated into English by John Rolleston Earle, M.A. Constable and Company, London, 1919. Anamnesis Edition 1.0.
 
 ## Downloads
 
